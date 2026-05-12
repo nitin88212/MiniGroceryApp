@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+  <title id="title">Mini Grocery App Preview</title>
+  <desc id="desc">Preview of the login, home, cart, checkout, and order success screens.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffbe6" />
+      <stop offset="0.48" stop-color="#f7fff2" />
+      <stop offset="1" stop-color="#eef9ff" />
+    </linearGradient>
+    <linearGradient id="phoneShadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#f6f8f4" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#1f2d1f" flood-opacity="0.18" />
+    </filter>
+    <style>
+      .title { font: 800 44px Arial, sans-serif; fill: #111111; }
+      .subtitle { font: 500 18px Arial, sans-serif; fill: #5c6458; }
+      .phone-title { font: 800 20px Arial, sans-serif; fill: #101510; }
+      .label { font: 700 13px Arial, sans-serif; fill: #1d261d; }
+      .muted { font: 500 12px Arial, sans-serif; fill: #687062; }
+      .small { font: 700 11px Arial, sans-serif; fill: #ffffff; }
+      .price { font: 800 13px Arial, sans-serif; fill: #0d3f12; }
+      .line { stroke: #dde6d6; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect width="1400" height="760" fill="url(#background)" />
+  <circle cx="1220" cy="120" r="150" fill="#ffd700" opacity="0.18" />
+  <circle cx="150" cy="650" r="180" fill="#008000" opacity="0.10" />
+
+  <text x="70" y="76" class="title">Mini Grocery Delivery App</text>
+  <text x="72" y="108" class="subtitle">Kotlin + XML assignment preview with OTP login, products, cart, checkout, and order success.</text>
+
+  <g transform="translate(70 155)" filter="url(#shadow)">
+    <rect width="220" height="470" rx="26" fill="#111111" />
+    <rect x="11" y="12" width="198" height="446" rx="20" fill="url(#phoneShadow)" />
+    <rect x="78" y="22" width="64" height="7" rx="4" fill="#1d1d1d" opacity="0.55" />
+    <rect x="11" y="12" width="198" height="165" rx="20" fill="#ffd700" />
+    <circle cx="110" cy="92" r="42" fill="#ffffff" opacity="0.9" />
+    <path d="M88 95c18-25 49-24 63-2-17-7-35 8-47 26-4-13-10-20-16-24z" fill="#008000" />
+    <text x="32" y="220" class="phone-title">Login</text>
+    <text x="32" y="247" class="muted">India's last minute app</text>
+    <rect x="30" y="282" width="160" height="44" rx="10" fill="#ffffff" stroke="#dde6d6" />
+    <text x="46" y="309" class="muted">+91 9876543210</text>
+    <rect x="30" y="342" width="160" height="44" rx="10" fill="#ffffff" stroke="#dde6d6" />
+    <text x="46" y="369" class="muted">OTP 1234</text>
+    <rect x="30" y="408" width="160" height="38" rx="11" fill="#111111" />
+    <text x="76" y="432" class="small">Verify OTP</text>
+  </g>
+
+  <g transform="translate(330 155)" filter="url(#shadow)">
+    <rect width="220" height="470" rx="26" fill="#111111" />
+    <rect x="11" y="12" width="198" height="446" rx="20" fill="#f6f7f2" />
+    <rect x="78" y="22" width="64" height="7" rx="4" fill="#1d1d1d" opacity="0.55" />
+    <text x="30" y="64" class="phone-title">Mini Grocery</text>
+    <rect x="28" y="82" width="164" height="36" rx="12" fill="#ffffff" stroke="#dde6d6" />
+    <text x="45" y="105" class="muted">Search products</text>
+    <rect x="28" y="136" width="164" height="76" rx="14" fill="#0f4c22" />
+    <text x="46" y="166" class="small">50% OFF</text>
+    <text x="46" y="188" class="small">First order</text>
+    <rect x="28" y="230" width="50" height="24" rx="12" fill="#008000" />
+    <text x="42" y="247" class="small">All</text>
+    <rect x="84" y="230" width="58" height="24" rx="12" fill="#ffffff" stroke="#dde6d6" />
+    <text x="96" y="247" class="muted">Fruits</text>
+    <rect x="30" y="274" width="74" height="112" rx="12" fill="#ffffff" stroke="#e7eee3" />
+    <circle cx="67" cy="308" r="22" fill="#ffd700" />
+    <text x="43" y="350" class="label">Banana</text>
+    <text x="43" y="370" class="price">Rs 50</text>
+    <rect x="118" y="274" width="74" height="112" rx="12" fill="#ffffff" stroke="#e7eee3" />
+    <circle cx="155" cy="308" r="22" fill="#f1564b" />
+    <text x="133" y="350" class="label">Apple</text>
+    <text x="133" y="370" class="price">Rs 120</text>
+    <rect x="66" y="412" width="88" height="34" rx="17" fill="#008000" />
+    <text x="82" y="434" class="small">View Cart</text>
+  </g>
+
+  <g transform="translate(590 155)" filter="url(#shadow)">
+    <rect width="220" height="470" rx="26" fill="#111111" />
+    <rect x="11" y="12" width="198" height="446" rx="20" fill="#ffffff" />
+    <rect x="78" y="22" width="64" height="7" rx="4" fill="#1d1d1d" opacity="0.55" />
+    <rect x="11" y="12" width="198" height="58" rx="20" fill="#ffd700" />
+    <text x="32" y="51" class="phone-title">Your Cart</text>
+    <rect x="28" y="94" width="164" height="74" rx="12" fill="#ffffff" stroke="#e3eadf" />
+    <circle cx="62" cy="131" r="20" fill="#ffd700" />
+    <text x="92" y="122" class="label">Fresh Bananas</text>
+    <text x="92" y="144" class="price">Rs 100</text>
+    <rect x="126" y="116" width="50" height="24" rx="7" fill="#edf7eb" />
+    <text x="143" y="133" class="label">2</text>
+    <rect x="28" y="188" width="164" height="74" rx="12" fill="#ffffff" stroke="#e3eadf" />
+    <circle cx="62" cy="225" r="20" fill="#f1564b" />
+    <text x="92" y="216" class="label">Red Apples</text>
+    <text x="92" y="238" class="price">Rs 120</text>
+    <line x1="30" y1="312" x2="190" y2="312" class="line" />
+    <text x="32" y="345" class="phone-title">Bill Summary</text>
+    <text x="32" y="376" class="muted">Item Total</text>
+    <text x="145" y="376" class="label">Rs 220</text>
+    <text x="32" y="402" class="muted">Delivery</text>
+    <text x="151" y="402" class="label">FREE</text>
+    <rect x="28" y="420" width="164" height="34" rx="10" fill="#008000" />
+    <text x="66" y="442" class="small">Checkout</text>
+  </g>
+
+  <g transform="translate(850 155)" filter="url(#shadow)">
+    <rect width="220" height="470" rx="26" fill="#111111" />
+    <rect x="11" y="12" width="198" height="446" rx="20" fill="#ffffff" />
+    <rect x="78" y="22" width="64" height="7" rx="4" fill="#1d1d1d" opacity="0.55" />
+    <rect x="11" y="12" width="198" height="58" rx="20" fill="#ffd700" />
+    <text x="32" y="51" class="phone-title">Checkout</text>
+    <text x="30" y="108" class="label">Delivery Address</text>
+    <rect x="28" y="124" width="164" height="86" rx="12" fill="#ffffff" stroke="#dde6d6" />
+    <text x="44" y="153" class="muted">Flat / House No.</text>
+    <text x="44" y="178" class="muted">Area, City</text>
+    <text x="30" y="254" class="label">Payment Method</text>
+    <circle cx="42" cy="286" r="9" fill="#008000" />
+    <text x="62" y="291" class="muted">Cash on Delivery</text>
+    <circle cx="42" cy="322" r="9" fill="#ffffff" stroke="#9ba496" />
+    <text x="62" y="327" class="muted">Online Payment</text>
+    <rect x="28" y="358" width="164" height="50" rx="12" fill="#fff3b0" />
+    <text x="48" y="389" class="label">2 items - Rs 220</text>
+    <rect x="28" y="420" width="164" height="34" rx="10" fill="#008000" />
+    <text x="72" y="442" class="small">Place Order</text>
+  </g>
+
+  <g transform="translate(1110 155)" filter="url(#shadow)">
+    <rect width="220" height="470" rx="26" fill="#111111" />
+    <rect x="11" y="12" width="198" height="446" rx="20" fill="#ffffff" />
+    <rect x="78" y="22" width="64" height="7" rx="4" fill="#1d1d1d" opacity="0.55" />
+    <circle cx="110" cy="118" r="44" fill="#e7f7e7" />
+    <path d="M88 118l15 16 31-35" fill="none" stroke="#008000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="50" y="196" class="phone-title">Order Placed</text>
+    <text x="57" y="226" class="muted">Order ID: #MG123456</text>
+    <rect x="28" y="258" width="164" height="112" rx="14" fill="#f8fbf4" stroke="#dde6d6" />
+    <text x="52" y="288" class="label">Items: 2</text>
+    <text x="52" y="314" class="label">Total: Rs 220</text>
+    <text x="52" y="340" class="label">Payment: COD</text>
+    <text x="42" y="402" class="muted">Estimated Delivery</text>
+    <text x="50" y="430" class="price">25 - 35 mins</text>
+  </g>
+
+  <text x="70" y="700" class="subtitle">Screens included: Login / OTP, Home, Cart, Checkout, Order Success</text>
+</svg>

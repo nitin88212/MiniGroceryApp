@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Mini Grocery App</string>
+    <string name="login_title">Login to Mini Grocery</string>
+    <string name="mobile_number">Mobile Number</string>
+    <string name="enter_otp">Enter OTP (1234)</string>
+    <string name="send_otp">Send OTP</string>
+    <string name="verify_otp">Verify OTP</string>
+    <string name="search_hint">Search products...</string>
+    <string name="view_cart">View Cart (%1$d)</string>
+    <string name="add">Add</string>
+    <string name="your_cart">Your Cart</string>
+    <string name="bill_summary">Bill Summary</string>
+    <string name="item_total">Item Total</string>
+    <string name="delivery_charges">Delivery Charges</string>
+    <string name="free">FREE</string>
+    <string name="grand_total">Grand Total</string>
+    <string name="proceed_to_checkout">Proceed to Checkout</string>
+    <string name="cart_empty">Your cart is empty</string>
+    <string name="checkout">Checkout</string>
+    <string name="delivery_address">Delivery Address</string>
+    <string name="address_hint">Flat / House No. / Area</string>
+    <string name="payment_method">Payment Method</string>
+    <string name="cod">Cash on Delivery</string>
+    <string name="online_payment">Online Payment</string>
+    <string name="place_order">Place Order</string>
+    <string name="order_total">Order Total: %1$s</string>
+    <string name="checkout_order_total">%1$d item(s) - %2$s</string>
+    <string name="order_summary">Items: %1$d\nTotal: %2$s\nPayment: %3$s\nDeliver to: %4$s</string>
+    <string name="order_success">Order Placed Successfully!</string>
+    <string name="order_id">Order ID: #MG%1$s</string>
+    <string name="estimated_delivery">Estimated Delivery: 25 - 35 mins</string>
+    <string name="continue_shopping">Continue Shopping</string>
+    <string name="banner_offer">Get 50% OFF\non your first order!</string>
+    <string name="shop_by_category">Shop by Category</string>
+    <string name="no_products_found">No products found. Try another search.</string>
+    <string name="remove_item">Remove item</string>
+</resources>
