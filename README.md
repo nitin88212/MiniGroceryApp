@@ -5,6 +5,26 @@ A simple grocery delivery Android app built for the OceanX Agency Kotlin Android
 ## Preview
 ![Mini Grocery App Preview](docs/preview.svg)
 
+## Screenshots
+
+### 1. Login Page (Mobile Number)
+![Login Mobile Number](screenshots/login_mobile.png)
+
+### 2. Login Page (OTP Verification)
+![Login OTP](screenshots/login_otp.png)
+
+### 3. Home Page
+![Home Screen](screenshots/home_screen.png)
+
+### 4. Your Cart Page
+![Cart Screen](screenshots/cart_screen.png)
+
+### 5. Checkout Page
+![Checkout Screen](screenshots/checkout_screen.png)
+
+### 6. Order Success Page
+![Order Success](screenshots/order_success.png)
+
 ## Features
 - Login with mobile number and mock OTP verification. Use OTP `1234`.
 - Home screen with search, category filtering, product image, product name, price, and add-to-cart controls.
